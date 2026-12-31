@@ -226,8 +226,6 @@ with st.sidebar:
         '<div class="sidebar-info">'
         '<b>Dibuat oleh:</b><br>'
         'I Gusti Gde Bagus Bhadrika Artawibawa<br>'
-        'NIM. 2208561052<br>'
-        'Universitas Udayana'
         '</div>',
         unsafe_allow_html=True,
     )
